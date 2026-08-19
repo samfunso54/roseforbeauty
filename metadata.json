@@ -1,0 +1,6 @@
+{
+  "name": "BiaRose Beauty",
+  "description": "Accessories by Rose — Luxury jewelry boutique celebrating timeless elegance, handcrafted signature pieces, rings, earrings, necklaces, and bespoke sets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

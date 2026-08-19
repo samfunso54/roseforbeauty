@@ -1,0 +1,538 @@
+{
+  "users": [
+    {
+      "id": "usr_admin",
+      "name": "Accessories by Rose Concierge Admin",
+      "email": "admin@accessoriesbyrose.com",
+      "role": "ADMIN",
+      "passwordHash": "1dc485bdd52bb420a773f070bd24edf9d22844ad3b4ad633bc87515b4f90209be7d13b238c06d4919f52c8787f1fadac9fb91fecd53f5d2cb142b6ba76c27809",
+      "passwordSalt": "47e1a645a64a8610123884059b36396c",
+      "phone": "+234 800 242 7673",
+      "address": "14A Admiralty Way, Lekki Phase 1, Lagos, Nigeria",
+      "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80",
+      "createdAt": "2026-08-17T08:12:47.137Z"
+    },
+    {
+      "id": "usr_sophia",
+      "name": "Sophia Montgomery",
+      "email": "sophia@luxury.com",
+      "role": "USER",
+      "passwordHash": "d2a120d8739f7dbeb8af223af3e0ab821d9f5b955ef8beb91cac65024d3ba2da4e56eea1e7daf82a8394cec390b26a88e3b3c2584c0b52c675f617aee4c24975",
+      "passwordSalt": "466d0e42c6cf3a88e5ddda0246840f36",
+      "phone": "+1 (555) 234-8900",
+      "address": "740 Park Avenue, Apt 11B, New York, NY 10021, USA",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80",
+      "createdAt": "2026-08-17T08:12:47.137Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat_necklaces",
+      "name": "Necklaces",
+      "slug": "necklaces",
+      "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=80",
+      "description": "Sculpted chokers, floating pendants, and luminous layered chains.",
+      "itemCount": 5
+    },
+    {
+      "id": "cat_rings",
+      "name": "Rings",
+      "slug": "rings",
+      "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=900&q=80",
+      "description": "Solitaire statements, pavé eternity bands, and architectural cocktail rings.",
+      "itemCount": 3
+    },
+    {
+      "id": "cat_earrings",
+      "name": "Earrings",
+      "slug": "earrings",
+      "image": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=900&q=80",
+      "description": "Lustrous drop pearls, diamond huggies, and cascading chandeliers.",
+      "itemCount": 3
+    },
+    {
+      "id": "cat_bracelets",
+      "name": "Bracelets",
+      "slug": "bracelets",
+      "image": "https://images.unsplash.com/photo-1611591475155-4286fa7c2e7f?auto=format&fit=crop&w=900&q=80",
+      "description": "Artisan tennis bracelets, sculpted gold bangles, and delicate cuffs.",
+      "itemCount": 2
+    },
+    {
+      "id": "cat_sets",
+      "name": "Jewelry Sets",
+      "slug": "jewelry-sets",
+      "image": "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=80",
+      "description": "Harmonious bridal suites and red-carpet jewelry ensembles.",
+      "itemCount": 2
+    }
+  ],
+  "products": [
+    {
+      "id": "prod_rose_gold_signature",
+      "name": "Rose Gold Signature Necklace",
+      "slug": "rose-gold-signature-necklace",
+      "description": "Our quintessential heirloom piece. Handcrafted in luminous 18k rose gold, featuring a bezel-set floating brilliant-cut diamond suspended along a featherlight diamond-cut cable chain.",
+      "price": 480,
+      "originalPrice": 550,
+      "category": "Necklaces",
+      "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=80"
+      ],
+      "stock": 14,
+      "sku": "BR-NC-001",
+      "material": "18k Solid Rose Gold, 0.45ct VVS1 Lab Diamond",
+      "size": "16\" - 18\" Adjustable Chain",
+      "status": "ACTIVE",
+      "featured": true,
+      "isNewArrival": false,
+      "rating": 4.9,
+      "reviewsCount": 38,
+      "createdAt": "2026-07-18T08:12:47.137Z",
+      "updatedAt": "2026-08-17T08:12:47.137Z"
+    },
+    {
+      "id": "prod_golden_serenity",
+      "name": "Golden Serenity Necklace",
+      "slug": "golden-serenity-necklace",
+      "description": "A poetic celebration of organic warmth. Features a hand-selected baroque freshwater pearl crowned with a champagne diamond cluster on an 18k yellow gold snake chain.",
+      "price": 620,
+      "category": "Necklaces",
+      "image": "https://images.unsplash.com/photo-1611085583191-a3b181a88401?auto=format&fit=crop&w=900&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1611085583191-a3b181a88401?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=80"
+      ],
+      "stock": 8,
+      "sku": "BR-NC-002",
+      "material": "18k Yellow Gold, Baroque Freshwater Pearl",
+      "size": "18\" Length with 2\" Extender",
+      "status": "ACTIVE",
+      "featured": true,
+      "isNewArrival": true,
+      "rating": 5,
+      "reviewsCount": 22,
+      "createdAt": "2026-08-02T08:12:47.137Z",
+      "updatedAt": "2026-08-17T08:12:47.137Z"
+    },
+    {
+      "id": "prod_celestial_diamond_pendant",
+      "name": "Celestial Diamond Crescent Pendant",
+      "slug": "celestial-diamond-crescent-pendant",
+      "description": "Sculpted like the twilight moon, shimmering with 24 pavé micro-diamonds set in 14k white and rose gold with a high-mirror polish.",
+      "price": 850,
+      "category": "Necklaces",
+      "image": "https://images.unsplash.com/photo-1506630448388-4e683c67ddb0?auto=format&fit=crop&w=900&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1506630448388-4e683c67ddb0?auto=format&fit=crop&w=900&q=80"
+      ],
+      "stock": 5,
+      "sku": "BR-NC-003",
+      "material": "14k White & Rose Gold, 0.70ct Natural Diamonds",
+      "size": "18\" Chain",
+      "status": "ACTIVE",
+      "featured": false,
+      "isNewArrival": true,
+      "rating": 4.8,
+      "reviewsCount": 16,
+      "createdAt": "2026-08-07T08:12:47.137Z",
+      "updatedAt": "2026-08-17T08:12:47.137Z"
+    },
+    {
+      "id": "prod_tahitian_black_pearl",
+      "name": "Tahitian Black Pearl Royal Choker",
+      "slug": "tahitian-black-pearl-royal-choker",
+      "description": "Luminous AAA-grade Tahitian pearls boasting deep peacock green and aubergine overtones, hand-knotted with silk thread and secured with an 18k rose gold diamond-encrusted barrel clasp.",
+      "price": 990,
+      "originalPrice": 1150,
+      "category": "Necklaces",
+      "image": "https://images.unsplash.com/photo-1535632787350-4e68ef0ac584?auto=format&fit=crop&w=900&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1535632787350-4e68ef0ac584?auto=format&fit=crop&w=900&q=80"
+      ],
+      "stock": 4,
+      "sku": "BR-NC-004",
+      "material": "Tahitian Cultured Pearls, 18k Rose Gold Clasp",
+      "size": "16\" Choker",
+      "status": "ACTIVE",
+      "featured": false,
+      "isNewArrival": false,
+      "rating": 4.9,
+      "reviewsCount": 29,
+      "createdAt": "2026-07-08T08:12:47.137Z",
+      "updatedAt": "2026-08-17T08:12:47.137Z"
+    },
+    {
+      "id": "prod_imperial_emerald_drop",
+      "name": "Imperial Emerald Drop Necklace",
+      "slug": "imperial-emerald-drop-necklace",
+      "description": "A striking emerald-cut Colombian emerald replica of timeless majesty, embraced by a tapered diamond halo in handcrafted 18k rose vermeil.",
+      "price": 1250,
+      "category": "Necklaces",
+      "image": "https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?auto=format&fit=crop&w=900&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?auto=format&fit=crop&w=900&q=80"
+      ],
+      "stock": 3,
+      "sku": "BR-NC-005",
+      "material": "18k Rose Gold, 2.5ct Colombian Emerald, 0.35ct Diamonds",
+      "size": "20\" Adjustable Chain",
+      "status": "ACTIVE",
+      "featured": true,
+      "isNewArrival": false,
+      "rating": 5,
+      "reviewsCount": 14,
+      "createdAt": "2026-07-23T08:12:47.137Z",
+      "updatedAt": "2026-08-17T08:12:47.137Z"
+    },
+    {
+      "id": "prod_eternal_bloom_ring",
+      "name": "Eternal Bloom Ring",
+      "slug": "eternal-bloom-ring",
+      "description": "Inspired by the opening rose petals of dawn. An exquisite 1.25ct oval diamond held in delicate six-petal prongs with secret pavé diamonds beneath the gallery.",
+      "price": 740,
+      "originalPrice": 820,
+      "category": "Rings",
+      "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=900&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?auto=format&fit=crop&w=900&q=80"
+      ],
+      "stock": 12,
+      "sku": "BR-RG-001",
+      "material": "18k Rose Gold, 1.25ct F/VS1 Lab Diamond",
+      "size": "US 5, 6, 7, 8, 9",
+      "status": "ACTIVE",
+      "featured": true,
+      "isNewArrival": false,
+      "rating": 5,
+      "reviewsCount": 45,
+      "createdAt": "2026-06-28T08:12:47.137Z",
+      "updatedAt": "2026-08-17T08:12:47.137Z"
+    },
+    {
+      "id": "prod_solitaire_champagne_gold",
+      "name": "Solitaire Champagne Gold Ring",
+      "slug": "solitaire-champagne-gold-ring",
+      "description": "Subtle satin-brushed champagne gold with a warm, cognac-toned bezel diamond. Designed for stackable understated opulence.",
+      "price": 580,
+      "category": "Rings",
+      "image": "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?auto=format&fit=crop&w=900&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?auto=format&fit=crop&w=900&q=80"
+      ],
+      "stock": 9,
+      "sku": "BR-RG-002",
+      "material": "18k Champagne Gold, 0.85ct Warm Diamond",
+      "size": "US 6, 7, 8",
+      "status": "ACTIVE",
+      "featured": false,
+      "isNewArrival": true,
+      "rating": 4.8,
+      "reviewsCount": 19,
+      "createdAt": "2026-08-05T08:12:47.137Z",
+      "updatedAt": "2026-08-17T08:12:47.137Z"
+    },
+    {
+      "id": "prod_rose_pave_entwined",
+      "name": "Rose Pavé Entwined Band",
+      "slug": "rose-pave-entwined-band",
+      "description": "Two interlocking ribbons of 18k solid rose gold and micro-set diamond pavé creating an endless infinity dance on your finger.",
+      "price": 390,
+      "category": "Rings",
+      "image": "https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?auto=format&fit=crop&w=900&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?auto=format&fit=crop&w=900&q=80"
+      ],
+      "stock": 15,
+      "sku": "BR-RG-003",
+      "material": "18k Solid Rose Gold, 0.30ct Pavé Diamonds",
+      "size": "US 5, 6, 7, 8",
+      "status": "ACTIVE",
+      "featured": false,
+      "isNewArrival": false,
+      "rating": 4.9,
+      "reviewsCount": 31,
+      "createdAt": "2026-07-13T08:12:47.137Z",
+      "updatedAt": "2026-08-17T08:12:47.137Z"
+    },
+    {
+      "id": "prod_biarose_pearl_earrings",
+      "name": "Rose Pearl Drop Earrings",
+      "slug": "rose-pearl-drop-earrings",
+      "description": "Ultra-refined drop earrings pairing perfectly spherical Japanese Akoya pearls with articulated rose gold diamond stems that catch the candlelight with every turn.",
+      "price": 420,
+      "category": "Earrings",
+      "image": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=900&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=900&q=80"
+      ],
+      "stock": 11,
+      "sku": "BR-ER-001",
+      "material": "18k Rose Gold, AAA Akoya Cultured Pearls, 0.15ct Diamonds",
+      "size": "1.2\" Drop Length",
+      "status": "ACTIVE",
+      "featured": true,
+      "isNewArrival": false,
+      "rating": 4.9,
+      "reviewsCount": 52,
+      "createdAt": "2026-07-03T08:12:47.137Z",
+      "updatedAt": "2026-08-17T08:12:47.137Z"
+    },
+    {
+      "id": "prod_lustrous_gold_huggies",
+      "name": "Lustrous Gold Huggies",
+      "slug": "lustrous-gold-huggies",
+      "description": "Chunky, polished 18k yellow gold huggie hoops engineered for effortless 24/7 wear with seamless clicker closure.",
+      "price": 290,
+      "originalPrice": 340,
+      "category": "Earrings",
+      "image": "https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=900&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=900&q=80"
+      ],
+      "stock": 20,
+      "sku": "BR-ER-002",
+      "material": "18k Solid Yellow Gold (Hypoallergenic)",
+      "size": "12mm Diameter",
+      "status": "ACTIVE",
+      "featured": false,
+      "isNewArrival": false,
+      "rating": 4.7,
+      "reviewsCount": 64,
+      "createdAt": "2026-06-18T08:12:47.137Z",
+      "updatedAt": "2026-08-17T08:12:47.137Z"
+    },
+    {
+      "id": "prod_chandelier_rose_quartz",
+      "name": "Chandelier Rose Quartz Earrings",
+      "slug": "chandelier-rose-quartz-earrings",
+      "description": "Soft pink Brazilian rose quartz gems cut in delicate briolettes, cascading like droplets from a diamond-studded rose gold canopy.",
+      "price": 510,
+      "category": "Earrings",
+      "image": "https://images.unsplash.com/photo-1596944924616-7b38e7cfac36?auto=format&fit=crop&w=900&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1596944924616-7b38e7cfac36?auto=format&fit=crop&w=900&q=80"
+      ],
+      "stock": 6,
+      "sku": "BR-ER-003",
+      "material": "18k Rose Vermeil, Natural Rose Quartz, White Topaz",
+      "size": "2.1\" Statement Drop",
+      "status": "ACTIVE",
+      "featured": false,
+      "isNewArrival": true,
+      "rating": 4.9,
+      "reviewsCount": 18,
+      "createdAt": "2026-08-09T08:12:47.137Z",
+      "updatedAt": "2026-08-17T08:12:47.137Z"
+    },
+    {
+      "id": "prod_royal_gold_bracelet",
+      "name": "Royal Gold Bracelet",
+      "slug": "royal-gold-bracelet",
+      "description": "A timeless tennis bracelet silhouette crafted with individually four-prong set brilliant stones and a double safety clasp in rich 18k champagne gold.",
+      "price": 880,
+      "originalPrice": 990,
+      "category": "Bracelets",
+      "image": "https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?auto=format&fit=crop&w=900&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1599643477877-530eb83abc8e?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=900&q=80"
+      ],
+      "stock": 7,
+      "sku": "BR-BR-001",
+      "material": "18k Champagne Gold, 3.00ct DEW Moissanite / Lab Diamonds",
+      "size": "7.0\" Standard Length",
+      "status": "ACTIVE",
+      "featured": true,
+      "isNewArrival": false,
+      "rating": 5,
+      "reviewsCount": 41,
+      "createdAt": "2026-07-13T08:12:47.137Z",
+      "updatedAt": "2026-08-17T08:12:47.137Z"
+    },
+    {
+      "id": "prod_rose_petal_sculpted_bangle",
+      "name": "Rose Petal Sculpted Bangle",
+      "slug": "rose-petal-sculpted-bangle",
+      "description": "Ergonomically shaped oval cuff with organic curved edges and flush-set bezel diamonds at the terminals.",
+      "price": 460,
+      "category": "Bracelets",
+      "image": "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=900&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=900&q=80"
+      ],
+      "stock": 10,
+      "sku": "BR-BR-002",
+      "material": "18k Solid Rose Gold, 0.20ct Accent Diamonds",
+      "size": "Medium (Fits wrists up to 6.75\")",
+      "status": "ACTIVE",
+      "featured": false,
+      "isNewArrival": true,
+      "rating": 4.8,
+      "reviewsCount": 15,
+      "createdAt": "2026-07-30T08:12:47.137Z",
+      "updatedAt": "2026-08-17T08:12:47.137Z"
+    },
+    {
+      "id": "prod_rose_elegance_set",
+      "name": "Rose Elegance Set",
+      "slug": "rose-elegance-set",
+      "description": "The ultimate signature bridal and gala triumvirate: includes the Rose Gold Signature Necklace, the matching Rose Pearl Drop Earrings, and the Eternal Bloom Ring, curated in our velvet keepsake jewel chest.",
+      "price": 1480,
+      "originalPrice": 1640,
+      "category": "Jewelry Sets",
+      "image": "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=900&q=80"
+      ],
+      "stock": 4,
+      "sku": "BR-ST-001",
+      "material": "18k Rose Gold Suite, Akoya Cultured Pearls & Lab Diamonds",
+      "size": "Necklace 17\", Earrings 1.2\", Ring Size Choice",
+      "status": "ACTIVE",
+      "featured": true,
+      "isNewArrival": true,
+      "rating": 5,
+      "reviewsCount": 28,
+      "createdAt": "2026-07-28T08:12:47.137Z",
+      "updatedAt": "2026-08-17T08:12:47.137Z"
+    },
+    {
+      "id": "prod_golden_empress_suite",
+      "name": "Golden Empress Suite",
+      "slug": "golden-empress-suite",
+      "description": "Majestic yellow gold ensemble pairing the Royal Gold Tennis Bracelet with a statement choker and matching drop earrings.",
+      "price": 2150,
+      "originalPrice": 2400,
+      "category": "Jewelry Sets",
+      "image": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=900&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?auto=format&fit=crop&w=900&q=80"
+      ],
+      "stock": 2,
+      "sku": "BR-ST-002",
+      "material": "18k Yellow Gold, High-Clarity Moissanite & Diamond accents",
+      "size": "Complete matching sizing suite",
+      "status": "ACTIVE",
+      "featured": true,
+      "isNewArrival": false,
+      "rating": 5,
+      "reviewsCount": 19,
+      "createdAt": "2026-06-18T08:12:47.137Z",
+      "updatedAt": "2026-08-17T08:12:47.137Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord_108291",
+      "orderNumber": "BR-2026-10829",
+      "userId": "usr_sophia",
+      "customerName": "Sophia Montgomery",
+      "email": "sophia@luxury.com",
+      "phone": "+1 (555) 234-8900",
+      "shippingAddress": {
+        "street": "740 Park Avenue, Apt 11B",
+        "city": "New York",
+        "state": "NY",
+        "country": "United States",
+        "postalCode": "10021"
+      },
+      "items": [
+        {
+          "productId": "prod_rose_gold_signature",
+          "name": "Rose Gold Signature Necklace",
+          "price": 480,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=80",
+          "selectedSize": "16\" - 18\" Adjustable Chain"
+        }
+      ],
+      "subtotal": 480,
+      "discount": 48,
+      "shippingFee": 0,
+      "total": 432,
+      "status": "DELIVERED",
+      "paymentMethod": "Credit Card (Stripe Secured)",
+      "trackingNumber": "DHL-EXPRESS-928472910",
+      "giftNote": "To my dearest Sophia, always shine brightly. — Henry",
+      "createdAt": "2026-08-12T08:12:47.137Z",
+      "updatedAt": "2026-08-16T08:12:47.137Z"
+    },
+    {
+      "id": "ord_108304",
+      "orderNumber": "BR-2026-10830",
+      "userId": "usr_sophia",
+      "customerName": "Sophia Montgomery",
+      "email": "sophia@luxury.com",
+      "phone": "+1 (555) 234-8900",
+      "shippingAddress": {
+        "street": "740 Park Avenue, Apt 11B",
+        "city": "New York",
+        "state": "NY",
+        "country": "United States",
+        "postalCode": "10021"
+      },
+      "items": [
+        {
+          "productId": "prod_biarose_pearl_earrings",
+          "name": "Rose Pearl Drop Earrings",
+          "price": 420,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=900&q=80",
+          "selectedSize": "1.2\" Drop"
+        },
+        {
+          "productId": "prod_eternal_bloom_ring",
+          "name": "Eternal Bloom Ring",
+          "price": 740,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=900&q=80",
+          "selectedSize": "US 6"
+        }
+      ],
+      "subtotal": 1160,
+      "discount": 0,
+      "shippingFee": 0,
+      "total": 1160,
+      "status": "HANDCRAFTING",
+      "paymentMethod": "Apple Pay",
+      "trackingNumber": "PENDING-DISPATCH",
+      "giftNote": "Anniversary celebration piece.",
+      "createdAt": "2026-08-16T20:12:47.137Z",
+      "updatedAt": "2026-08-17T08:12:47.137Z"
+    }
+  ],
+  "contactMessages": [
+    {
+      "id": "msg_001",
+      "name": "Lady Vivienne Sterling",
+      "email": "vivienne.sterling@mayfair.co.uk",
+      "phone": "+44 20 7946 0912",
+      "subject": "Bespoke Bridal Suite Consultation",
+      "message": "Greetings. I am inquiring about customizing the Rose Elegance Bridal Set with natural unheated pink sapphires for my upcoming wedding at Lake Como. Would love a private concierge call.",
+      "status": "UNREAD",
+      "createdAt": "2026-08-17T04:12:47.137Z"
+    },
+    {
+      "id": "msg_002",
+      "name": "Chidinma Okafor",
+      "email": "chidinma.o@lagosluxury.ng",
+      "phone": "+234 803 123 4567",
+      "subject": "Private Showroom Appointment in Victoria Island",
+      "message": "Hello Accessories by Rose team, I would like to schedule a private viewing this Saturday afternoon for your high jewelry collection.",
+      "status": "READ",
+      "createdAt": "2026-08-15T08:12:47.137Z"
+    }
+  ],
+  "resetTokens": {},
+  "sessions": {}
+}
